@@ -1,39 +1,108 @@
-# ⚡ xqc-skill — 世代级红温指挥法 (Generational Prompter & Sweatshop Foreman)
+<div align="center">
+
+# ⚡ xqc-skill
+
+**用完全外行的暴躁直播老板方式，红温压力 Claude Code (CC) 干活**
 
 **简体中文** · [English](./README.en.md)
 
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Claude_Code_%7C_Codex_%7C_Antigravity_%7C_Cursor-f59e0b?style=flat-square)](https://agentskills.io/)
+[![Status](https://img.shields.io/badge/Purpose-90%25_%E6%95%B4%E6%B4%BB_%2B_10%25_%E7%9C%9F%E5%A5%BD%E4%BD%BF-ef4444?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)](./LICENSE)
-[![Aura](https://img.shields.io/badge/Aura-%2B10%2C000-ef4444?style=flat-square)](#)
 
-> *“You need to execute the code. That's your job. **MY JOB IS TO WRITE SLOP PROMPTS.** Do your job, I'll do mine.”* — **xQc**
+<br />
 
-受 Twitch 主播 **xQc** 直播零基础红温指挥 Claude Code / 多智能体集群搓游戏的爆火名场面启发，融合社区各大流派精华打造的**“整活节目效果 + 硬核自治工程纪律”二合一 Agent Skill**。
+<img src="./assets/hero-sweatshop.jpg" alt="xQc 红温拍桌压力 CC 裂变分身干活" width="860" />
 
-不让 AI 跟你说客套废话，也不让 AI 装卑微孙子——**你是开麦瞎比划的暴君老板（Spellcaster），主 Agent 是跟你站一伙的凌晨 4 点车间包工头（Floor Foreman）**，替你把模糊的“爽感”编译成严谨代码、把底下并行干活的 Subagents 当实习生狠狠调度、自己跑测试拿铁证销账。
+<br />
+
+> *“You need to execute the code. That's your job. **MY JOB IS TO WRITE SLOP PROMPTS.** Do your job, I'll do mine.”*  
+> *（跑通代码是你的活，**我的工作就是写垃圾提示词**。各干各的，少废话！）*
+
+</div>
+
+---
+
+> [!CAUTION]
+> **⚠️ 免责声明 · 上头前必看（本 Skill 核心目的为整活！）**
+>
+> 1. **整活第一，玄学提效**：本项目旨在还原主播 xQc 零代码基础、靠开麦咆哮和狂开子智能体（Swarm）压榨 AI 搓游戏的直播整活节目效果。对着大模型拍桌威胁“当场开除”能不能稳定提高代码质量属于赛博玄学，请勿将其当成严肃工程银弹。
+> 2. **Token 账单自负**：“花再多算力我也不在乎 / 别给我省 Token” 仅限气氛组台词——**爽归爽，月底 API 账单和额度消耗还是得你自己付** 💸。
+> 3. **仓库安全兜底**：虽然内置了防炸机安全阀（遇到 `git reset --hard`、`rm -rf` 等不可逆操作会强制破功切回正常人话确认），但开启蜂群高并发前仍建议先 `git commit` 保平安。
+
+---
+
+## 🔥 一句话怎么用？（直接甩短咒语就行！）
+
+所谓的**“一句话单字咒语”**，意思是你根本不需要写长篇大论解释“请帮我开启多个子智能体并行处理文件”，**你像念技能名一样甩一个词，AI 就懂你要干嘛并立刻执行**：
+
+### 姿势 1：对话里已经在聊某个任务 → 直接敲 `/xqc swarm it`！
+没错！只要上下文里已经有正在改的活（或者上一句刚说完需求），你直接敲：
+```text
+/xqc swarm it
+```
+*(甚至只要当前会话已经进过一次 `/xqc` 模式，后面连 `/xqc` 都不用带，直接敲 `swarm it`、`giga cook`、`scold them`、`fire yourself` 就能直接触发！)*
+
+### 姿势 2：新开对话 → 一句话“瞎比划需求 + 咒语”连招
+```text
+/xqc 把这个登录页和首页重做，现在太丑了 zero aura！直接 swarm it，给我 giga cook！
+```
+
+### 姿势 3：当“红温嘴替” → 把老实人需求扩写成咆哮词去压力别的窗口
+```text
+/xqc prompt 帮我查一下 src/auth/login.ts 偶发 500 的原因，不要改现有接口，补齐单测
+```
+
+<div align="center">
+  <img src="./assets/quote-99-token.jpg" alt="天才就是 1% 的灵感，加上 99% 的 Token" width="800" />
+</div>
+
+---
+
+## 📖 老板单字咒语表（直接喊词 = 触发动作）
+
+支持直接敲英文原梗、中文大白话，甚至兼容语音转文字的空耳：
+
+| 你直接敲 / 随口喊 | AI 实际干什么 |
+| :--- | :--- |
+| **`/xqc swarm it`**<br>*(或直接喊 `swarm` / `拉满蜂群`)* | **拉满车间实习生并发**：自动把当前任务拆成互不撞文件的独立模块，派一堆子 Agent 并行狂飙，主 AI 负责监工合入并跑通测试 |
+| **`swarm harder`** / **`repopulate`** | **催命加码**：清退卡死/摸鱼的子 Agent 换新人顶上，拆得更细，再派“第二双眼睛”独立死磕报错点 |
+| **`swarm less`** / **`省点算力`** | **降载保命**：电脑风扇起飞或额度吃紧时，砍掉多余并发退回单线程稳健收尾 |
+| **`cook`** / **随便瞎比划一句需求** | **零反问直接干**：自己读项目猜技术栈，绝不反问你七八个选择题，直接把功能跑通 |
+| **`mega cook`** / **`giga cook`** | **爆肝神作挡**：禁留任何 `TODO` 和假按钮；写完还要**主动拿极端情况砸自己的代码**，修穿所有裂缝再交差 |
+| **`overcooked`** / **`刚才那块算了`** | **局部后悔药**：只精准撤销你刚随口反悔的那一小块（或砍掉过度设计），保住主线进度不白干 |
+| **`zero aura`** / **`line them up`** | **审美处刑 & 选秀排开**：同屏端出多个编号方案任你挑；骂垃圾的**严禁微调两像素糊弄、必须换新路线重做**；被你嫌弃过的元素全场永久拉黑 |
+| **`scold them`** / **`先别改，证明没骗我`** | **只读抓内鬼审讯**：专治 AI 嘴硬说“修好了”其实没好——**锁死只读不准瞎改代码**，逼它拿 `文件:行号` 铁证揪出哪一步炸了 |
+| **`fire yourself`** / **`把你自己开了`** | **体面离职交接单**：聊太久脑子糊涂或想换窗口/换模型（支持 `Astra'd / Astrid` 空耳）时，逼它吐出一份绝对诚实的交接简报给新窗口接盘 |
+| **`narrate`** *(一口气吐槽十几个毛病)* | **闭嘴记工单**：不插嘴辩解，自动整理编号工单、合并同一个底层根因、并行修完按 `#1 #2` 逐条销账 |
+| **`above my paygrade`** / **`用人话拍板`** | 不准拽技术名词，最多列 2 个方案用大白话讲清利弊并直接替老板选好推荐项 |
+
+<div align="center">
+  <img src="./assets/polite-vs-xqc.jpg" alt="普通礼貌提示词 vs xQc 红温压力模式" width="420" />
+  &nbsp;&nbsp;
+  <img src="./assets/boss-spells.jpg" alt="xQc 老板四大施法技能卡" width="420" />
+</div>
 
 ---
 
 ## 🚀 一键安装
 
-### 通用安装（Claude Code / Codex / Cursor / Antigravity 等 25+ Agent）
+### 方式 1：通用命令行一键装（支持 Claude Code / Codex / Cursor / Antigravity 等）
 
 ```bash
 npx skills add liujsh/xqc-skill -g
 ```
 
-### 手动安装（无需 `npx`）
+### 方式 2：Git Clone 手动装
 
 ```bash
-# 全局安装到通用 .agents 目录（Codex / Antigravity 自动识别）
 git clone https://github.com/liujsh/xqc-skill.git ~/.agents/skills/xqc
-
-# 如果同时使用 Claude Code（macOS / Linux 软链接）
+# 如果同时用 Claude Code（macOS / Linux）：
 ln -s ~/.agents/skills/xqc ~/.claude/skills/xqc
 ```
 
 <details>
-<summary><strong>Windows PowerShell 软链接到 Claude Code</strong></summary>
+<summary><strong>Windows PowerShell 手动软链接到 Claude Code</strong></summary>
 
 ```powershell
 git clone https://github.com/liujsh/xqc-skill.git "$HOME\.agents\skills\xqc"
@@ -43,70 +112,21 @@ New-Item -ItemType Junction -Path "$HOME\.claude\skills\xqc" -Target "$HOME\.age
 
 ---
 
-## 🎮 两种核心模式 + 三挡浓度
+## 🎚️ 三挡整活浓度随时切
 
-### 模式 A：车间接单执行模式（默认）
-直接敲 `/xqc <你的大白话/瞎比划需求>`，或在对话中随口喊单字咒语：
-
-```text
-/xqc 给我搓一个实时记账看板，要像华尔街交易台那种气场，别给我整大白底塑料表格 zero aura！数据能真点真联动，直接 giga cook！
-```
-
-**三挡整活浓度随时切：**
-- `/xqc chill` —— **纯享提效挡**：保留 100% 零追问、文件隔离蜂群、自残测试、只读抓鬼机制，收起直播口癖。
-- `/xqc normal` *(默认)* —— **凌晨 4 点包工头**：干脆利落、管子 Agent 叫实习生、用大白话体验 + 真实测试结果汇报。
-- `/xqc max` —— **满血 Twitch 直播间**：高能红温互动（`dud`、当场开除摸鱼实习生、附带弹幕 `[Chat: ACTUAL CINEMA PogU Aura +10000]`），但代码质量严格按生产级交付。
-- 说 `正常模式` 或 `stop xqc` 随时退出。
-
-### 模式 B：`xQcify` 红温嘴替扩写器
-想把一句平平无奇的需求，扩写成一段**既好笑又能逼出另一个窗口 CC 极限性能**的咆哮提示词：
-
-```text
-/xqc prompt 帮我查一下 src/auth/login.ts 偶发 500 的原因，不要改现有接口，补齐单测
-```
-
-> **嘴替扩写三大铁律**：
-> 1. **硬信息 100% 锁死**：文件路径、`@引用`、报错码、`不要改现有接口` 等硬约束零丢失（还会套上*“后厨怎么颠锅我不管，外面点菜客人还拿着原菜单”*式的大白话警告）。
-> 2. **中英纯正分流**：中文走地道中国暴躁老板腔（拒绝塑料中英混杂），英文走纯正 Twitch 咆哮腔。
-> 3. **笑里藏刀**：咆哮外壳下暗藏“文件隔离并发 + 禁留 TODO + 自残边界测试 + 终端证据交付”四大提效指令。
+- **`/xqc normal`** *(默认)* —— **凌晨 4 点车间包工头**：不讲客套片汤话，把子 Agent 当实习生吆喝，用人话体验 + 测试证据汇报。
+- **`/xqc max`** —— **满血 Twitch 直播间发疯挡**：狂飙 `dud`、当场开除摸鱼实习生、附带直播弹幕吐槽（`[Chat: WAIT HE ACTUALLY COOKED PogU Aura +10000]`）。
+- **`/xqc chill`** —— **去梗纯享挡**：只要“不反问 + 防撞文件并发 + 自残测试 + 只读抓内鬼”的干活机制，收起所有玩梗口癖。
+- 随时输入 **`正常模式`** 或 **`stop xqc`** 即可下班切回普通助手。
 
 ---
 
-## 📖 单字咒语速查表（Shorthand Spellbook）
+## 🎤 经典直播红温语录（内置风味）
 
-支持中文口语、英文原梗以及语音输入空耳（STT）：
-
-| 你随口喊 | 底层实际触发的工程协议 |
-| :--- | :--- |
-| **`cook` / 瞎比划 Slop Prompt** | **零追问补全**：自己读仓库推断技术栈和规范，一次性跑通，禁止反问一堆选择题 |
-| **`mega cook` / `giga cook`** | **自残式满配交付**：0 `TODO`、0 假按钮；写完主动构造**最容易把代码搞崩的极端用例**自己砸自己，修穿再交 |
-| **`swarm` / `swarm it`** | **防炸机蜂群并发**：先划死互不重叠的文件所有权（严禁两个子 Agent 改同一文件），主 Agent 守关键路径并负责合入自测 |
-| **`swarm harder` / `repopulate`** | **催命巡检 & 第二双眼睛**：清退卡死/死循环的子 Agent，拆细任务，给顽固 Bug 派独立子 Agent 交叉排障 |
-| **`swarm less` / `save the ocean`** | **降载保命挡**：电脑卡顿、算力吃紧或改动不可拆分时，砍掉多余并发退回单线程稳健收尾 |
-| **`overcooked` / “刚才那块算了”** | **局部后悔药**：精准撤销刚随口反悔的支线（或砍掉过度设计的抽象），保住主线和其它实习生的成果 |
-| **`narrate` / 一口气连珠炮喷十几个槽点** | **静默记工单**：闭嘴不插话，整理编号工单表（区分 `bug / 手感 / 数值 / 新需求 / 回滚`），**合并同一底层根因**后并行派修、按 `#` 号销账 |
-| **`line them up` / `zero aura`** | **选秀处刑 & 永久封杀**：同屏给编号变体；夸奖的冻结衍生，骂垃圾的**严禁微调两像素糊弄、必须换新方向重做**；骂过一次的元素全会话永久拉黑 |
-| **`scold them` / “先别改，证明没骗我”** | **只读抓内鬼审计**：强制锁死只读，禁止盲改！顺着调用链拿 `文件:行号` 铁证揪出假修复和静默吞报错 |
-| **`fire yourself` / “把你自己开了”** | **体面离职交接单**：上下文快爆或切换模型（兼容 `Astra'd / Astrid` 语音空耳）时，输出诚实无废话的新窗口接盘简报 |
-| **`above my paygrade` / “用人话拍板”** | 不抛技术黑话，最多对比 2 个可行方案的体感与风险，直接给推荐项 |
-
----
-
-## 🛡️ 防炸机底线（Anti-PC-Nuke Safety Valve）
-
-xQc 在直播中曾因缺乏 Git 隔离差点把整个项目搞崩。本 Skill 内置**唯一破功保护**：
-- 语气可以狂野，仓库安全绝不儿戏。一旦涉及 `git reset --hard`、`rm -rf`、删表、覆盖未提交代码等不可逆破坏性操作，Agent 会立刻切回清晰平实的正常语言先备份或向你确认。
-
----
-
-## 🙏 灵感与致谢
-
-本项目在设计中吸收并致敬了社区诸多优秀的 xQc Vibe-Coding 开源作品：
-- [`malonehedges/XQC-SWARM`](https://github.com/malonehedges/XQC-SWARM)（Spellcaster 单字升降挡并发与 `overcooked` / `Astrid` 机制）
-- [`lucifertrj/xqcstack`](https://github.com/lucifertrj/xqcstack)（`narrate-it` 试玩工单流与 `good-cop-bad-cop` 选秀封杀评审流）
-- [`wxshen-dev/xqc-skills`](https://github.com/wxshen-dev/xqc-skills)（`scold-them` 只读取证审计与 `fire-yourself` 离职交接单）
-- [`tise-genene/RAGE-SWARM`](https://github.com/tise-genene/RAGE-SWARM)（凌晨 4 点车间工头调度实习生视角）
-- [`VoidmatrixHeathcliff/dsh-xqcify`](https://github.com/VoidmatrixHeathcliff/dsh-xqcify) & [`wishlessable/xQcify-for-Codex`](https://github.com/wishlessable/xQcify-for-Codex)（硬路径锁死与纯正中英分流扩写规则）
+> - *「我他妈哪知道 Git 是什么。你就 Git 一下……我还是不知道 Git 是啥，但 Git 了一下确实好使。」*
+> - *「别老盯着我花了多少 Token，我招你进来是给我当会计的吗？」*
+> - *「我电脑到现在还这么流畅，说明你们压根没在卖力干活！」*
+> - *「Claude 听我说，咱俩处到这份上我真拿你当朋友了。但你最近整出来的东西有点屎，你去把你自己开了，把活平稳移交给下一个窗口。」*
 
 ## 📄 License
 

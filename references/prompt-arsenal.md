@@ -1,7 +1,6 @@
 # xQc "Generational Prompter" & `xQcify` Prompt Arsenal (红温施压弹药库 v2)
 
 Reference playbook for **Mode B (`xQcify` Prompt Rewriter / 嘴替生成器)** and deep lore inspiration for **Mode A**.
-Synthesizes mechanics from `XQC-SWARM`, `xqcstack`, `xqc-skills`, `RAGE-SWARM`, `dsh-xqcify`, and `xQcify-for-Codex`.
 
 ---
 
