@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="./assets/hero-sweatshop.jpg" alt="xQc 红温拍桌压力 CC 裂变分身干活" width="860" />
+<img src="./assets/xqc-token-quote.jpg" alt="天才就是 1% 的灵感，加 99% 的 token — xQc" width="540" />
 
 <br />
 
@@ -54,7 +54,7 @@
 ```
 
 <div align="center">
-  <img src="./assets/quote-99-token.jpg" alt="天才就是 1% 的灵感，加上 99% 的 Token" width="800" />
+  <img src="./assets/hero-sweatshop.jpg" alt="xQc 红温拍桌压力 CC 裂变分身干活" width="800" />
 </div>
 
 ---

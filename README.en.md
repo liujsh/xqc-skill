@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="./assets/hero-sweatshop.jpg" alt="4am Streamer Boss Pressuring CC Agent Swarm" width="860" />
+<img src="./assets/xqc-token-quote.jpg" alt="Genius is 1% inspiration and 99% tokens — xQc" width="540" />
 
 <br />
 
@@ -52,7 +52,7 @@ You don't need to write polite 3-paragraph specs explaining how to coordinate su
 ```
 
 <div align="center">
-  <img src="./assets/quote-99-token.jpg" alt="Genius is 1% inspiration and 99% tokens" width="800" />
+  <img src="./assets/hero-sweatshop.jpg" alt="4am Streamer Boss Pressuring CC Agent Swarm" width="800" />
 </div>
 
 ---
